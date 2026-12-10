@@ -67,18 +67,15 @@ function LoginForm({ currentUser, setCurrentUser, postUsers, onLoginSuccess, nav
         // FIRST USER BECOMES OWNER
         userToSave.role = users.length === 0 ? 'owner' : currentUser.role;
 
-        const registerresponse = postUsers(userToSave);
-        console.log(registerresponse);
+        const registerresponse = await postUsers(userToSave);
 
         if (registerresponse.ok) {
-          const userSaveToLocalstorage = await registerresponse.json();
+          const newUser = await registerresponse.json();
           if (onLoginSuccess) {
-            onLoginSuccess(userSaveToLocalstorage);
-          }
-          if (showToast) {
-            showToast("User Registered/Login successfully!");
-          }
-          navigate(getHomeRoute(userSaveToLocalstorage.role));
+            onLoginSuccess(newUser)
+          };
+          if (showToast) showToast("User Registered/Login successfully!");
+          navigate(getHomeRoute(newUser.role));
         }
       } else {
         if (existingUser && existingUser.password === currentUser.password) {
@@ -129,7 +126,7 @@ function LoginForm({ currentUser, setCurrentUser, postUsers, onLoginSuccess, nav
 
   const handleFillDemoClick = () => {
     setCurrentUser({
-      userid:'isha-101',
+      userid: 'isha-101',
       password: 'isha',
       ...(isRegister ? { role: 'Sales Executive' } : {}),
     });

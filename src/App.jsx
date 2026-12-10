@@ -188,29 +188,26 @@ function App() {
   }, []);
 
   async function postUsers(newUser) {
-    const registerresponse = await fetch(`${API_URL}/users`, {
+
+    const res = await fetch(`${API_URL}/users`, {
       method: 'POST',
-      headers: {
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify(newUser)
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(newUser),
     });
 
-    return registerresponse;
+    if (res.ok) {
+      const updatedUsers = [...users, newUser];
+      setUsers(updatedUsers);
+      localStorage.setItem('users', JSON.stringify(updatedUsers));
+    }
+
+    return res;
   }
-  //handle login or register user successfully 
-  function onLoginSuccess(newUser) {
 
-    // Save user to users list in localStorage 
-    const updatedUsers = [...users, newUser];
-    setUsers(updatedUsers);
-    localStorage.setItem('users', JSON.stringify(updatedUsers));
-
-    // Save current logged-in user currentuser state
-    setCurrentUser(newUser);
-
-    localStorage.setItem('currentUser', JSON.stringify(newUser));
-
+  // Handle login or register user successfully
+  function onLoginSuccess(user) {
+    setCurrentUser(user);
+    localStorage.setItem('currentUser', JSON.stringify(user));
   }
 
   // handler to add a new lead

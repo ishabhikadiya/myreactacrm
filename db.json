@@ -1,16 +1,10 @@
 {
   "users": [
     {
-      "id": "CD66XGbtKRA",
+      "id": "ngbr8QiZNoI",
       "userid": "isha-101",
       "password": "isha",
       "role": "owner"
-    },
-    {
-      "id": "lps4oCNk5H0",
-      "userid": "STF-007-isha bhikadiya",
-      "password": "isha123",
-      "role": "Sales Manager"
     }
   ],
   "leads": [
