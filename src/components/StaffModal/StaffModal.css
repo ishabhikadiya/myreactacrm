@@ -1,0 +1,31 @@
+/* ==========================================================
+   Staff Modal Specific Styles
+   (Base modal shell & buttons live in src/styles/common-modal.css)
+   ========================================================== */
+
+.staff-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.staff-modal-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.staff-modal-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.staff-modal-textarea {
+  resize: vertical;
+  min-height: 68px;
+}
+
+@media (max-width: 560px) {
+  .staff-modal-grid {
+    grid-template-columns: 1fr;
+  }
+}

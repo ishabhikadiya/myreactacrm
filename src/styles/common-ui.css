@@ -1,0 +1,173 @@
+/* ==========================================================
+   COMMON UI STYLES (Shared across Tables, Badges, Cards)
+   ========================================================== */
+
+/* Serial Number Badge */
+.sr-number {
+  font-weight: 700;
+  color: #64748b;
+  font-size: 12px;
+  background-color: #f1f5f9;
+  padding: 2px 7px;
+  border-radius: 6px;
+  display: inline-block;
+  min-width: 18px;
+  text-align: center;
+}
+
+/* Status / Stage Pill Variants */
+.stage-yellow {
+  background-color: #fffbeb;
+  color: #b45309;
+  border: 1px solid #fde68a;
+}
+
+.stage-yellow .stage-dot {
+  background-color: #f59e0b;
+  box-shadow: 0 0 5px rgba(245, 158, 11, 0.45);
+}
+
+.stage-green {
+  background-color: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.stage-green .stage-dot {
+  background-color: #10b981;
+  box-shadow: 0 0 5px rgba(16, 185, 129, 0.45);
+}
+
+.stage-red {
+  background-color: #fff1f2;
+  color: #e11d48;
+  border: 1px solid #fecdd3;
+}
+
+.stage-red .stage-dot {
+  background-color: #f43f5e;
+  box-shadow: 0 0 5px rgba(244, 63, 94, 0.45);
+}
+
+/* Shared Table Action Buttons */
+.action-btn {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  padding: 0;
+}
+
+.action-btn:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.action-btn.view-btn {
+  background-color: #f0fdfa;
+  border-color: #99f6e4;
+  color: #0d9488;
+}
+
+.action-btn.view-btn:hover,
+.action-btn.view-btn.active {
+  background-color: #0d9488;
+  border-color: #0d9488;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(13, 148, 136, 0.3);
+  transform: translateY(-1px);
+}
+
+.action-btn.meeting-btn {
+  background-color: #faf5ff;
+  border-color: #e9d5ff;
+  color: #7e22ce;
+}
+
+.action-btn.meeting-btn:hover {
+  background-color: #7e22ce;
+  border-color: #7e22ce;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(126, 34, 206, 0.25);
+  transform: translateY(-1px);
+}
+
+.action-btn.edit-btn {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+.action-btn.edit-btn:hover {
+  background-color: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
+  transform: translateY(-1px);
+}
+
+.action-btn.delete-btn {
+  background-color: #fff1f2;
+  border-color: #fecdd3;
+  color: #e11d48;
+}
+
+.action-btn.delete-btn:hover {
+  background-color: #e11d48;
+  border-color: #e11d48;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(225, 29, 72, 0.3);
+  transform: translateY(-1px);
+}
+
+/* Shared KPI Stat Card Internals */
+.stat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.stat-icon-wrapper {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-blue { background-color: #f0fdfa; color: #0d9488; }
+.icon-teal { background-color: #f0fdf4; color: #0f766e; }
+.icon-purple { background-color: #faf5ff; color: #7e22ce; }
+.icon-emerald { background-color: #ecfdf5; color: #047857; }
+.icon-rose { background-color: #fef2f2; color: #dc2626; }
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.stat-hint {
+  font-size: 11.5px;
+  color: #94a3b8;
+}

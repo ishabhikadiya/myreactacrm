@@ -1,0 +1,844 @@
+{
+  "users": [
+    {
+      "id": "CD66XGbtKRA",
+      "userid": "isha-101",
+      "password": "isha",
+      "role": "owner"
+    },
+    {
+      "id": "lps4oCNk5H0",
+      "userid": "STF-007-isha bhikadiya",
+      "password": "isha123",
+      "role": "Sales Manager"
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-1",
+      "name": "isha Bhikadiya",
+      "email": "sarah.connor@cyberdyne.io",
+      "phone": "+1 (555) 349-8201",
+      "dob": "1988-04-12",
+      "gender": "Female",
+      "address": "404 Skynet Blvd, Suite 210",
+      "pincode": "94107",
+      "city": "San Francisco",
+      "state": "California",
+      "country": "United States",
+      "description": "Looking for automated security compliance platform and cloud migration.",
+      "dealValue": "45000",
+      "pipelineStage": "Not Interested",
+      "acquisitionSource": "Organic Search",
+      "assignedTo": "Priya Verma (Regional Sales Executive)",
+      "leadStage": "Not Interested",
+      "status": "Not Interested",
+      "serviceInterestedIn": "",
+      "followUps": [
+        {
+          "title": "ishan",
+          "type": "Call",
+          "status": "Pending",
+          "dueDate": "2026-11-05",
+          "dueTime": "11:30 AM",
+          "notes": "ishan ishan\n",
+          "leadId": "lead-1",
+          "assignTo": "Alex Johnson (Sales Team Leader)",
+          "id": "1793607357519",
+          "followUp": "ishan",
+          "leadName": "isha Bhikadiya",
+          "assignedTo": "Alex Johnson (Sales Team Leader)"
+        }
+      ],
+      "comment": "[ei2uyfu"
+    },
+    {
+      "id": "lead-2",
+      "name": "Alex Johnson",
+      "email": "alex.j@samplecorp.com",
+      "phone": "+1 (555) 782-4190",
+      "dob": "1992-09-25",
+      "gender": "Male",
+      "address": "1200 Innovation Way, 5th Floor",
+      "pincode": "78701",
+      "city": "Austin",
+      "state": "Texas",
+      "country": "United States",
+      "description": "Interested in CRM enterprise licensing for a sales team of 35 reps.",
+      "dealValue": "32000",
+      "pipelineStage": "New Lead",
+      "acquisitionSource": "Referral",
+      "assignedTo": "Mahesh Yadav (Packaging & Dispatch Helper)",
+      "followUps": [],
+      "leadStage": "New Lead",
+      "status": "Active",
+      "serviceInterestedIn": ""
+    },
+    {
+      "id": "lead-3",
+      "name": "Elena Rostova",
+      "email": "elena.rostova@auroraglobal.com",
+      "phone": "+1 (555) 612-9043",
+      "dob": "1985-11-18",
+      "gender": "Female",
+      "address": "88 Hudson Yards, Tower A",
+      "pincode": "10001",
+      "city": "New York",
+      "state": "New York",
+      "country": "United States",
+      "description": "Requires multi-tenant SaaS integration and customized analytics dashboard.",
+      "dealValue": "68000",
+      "pipelineStage": "Negotiation",
+      "acquisitionSource": "Website",
+      "assignedTo": "Ramesh Kumar (Machine Operator)",
+      "followUps": []
+    },
+    {
+      "id": "lead-4",
+      "name": "Marcus Vance",
+      "email": "m.vance@vancetech.co.uk",
+      "phone": "+44 20 7946 0912",
+      "dob": "1990-03-08",
+      "gender": "Male",
+      "address": "25 Bishopsgate, Financial District",
+      "pincode": "EC2N 4BQ",
+      "city": "London",
+      "state": "Greater London",
+      "country": "United Kingdom",
+      "description": "Evaluating CRM vendors to replace legacy on-premise system.",
+      "dealValue": "52000",
+      "pipelineStage": "New Lead",
+      "acquisitionSource": "Paid Ads",
+      "assignedTo": "Suresh Patel (Production Floor Supervisor)",
+      "followUps": [],
+      "leadStage": "New Lead",
+      "status": "Lost",
+      "serviceInterestedIn": ""
+    },
+    {
+      "id": "lead-5",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@nexusfintech.in",
+      "phone": "+91 98201 45678",
+      "dob": "1994-07-22",
+      "gender": "Female",
+      "address": "Plot 18, Cyber City, Phase 2",
+      "pincode": "122002",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "country": "India",
+      "description": "Needs real-time lead capture webhook and payment gateway integration.",
+      "dealValue": "28000",
+      "pipelineStage": "Contacted",
+      "acquisitionSource": "Social Media",
+      "assignedTo": "Ramesh Kumar (Machine Operator)",
+      "followUps": []
+    },
+    {
+      "id": "lead-6",
+      "name": "David Kim",
+      "email": "david.kim@hyperionai.io",
+      "phone": "+1 (555) 431-8976",
+      "dob": "1987-01-30",
+      "gender": "Male",
+      "address": "550 2nd Ave, Suite 300",
+      "pincode": "98104",
+      "city": "Seattle",
+      "state": "Washington",
+      "country": "United States",
+      "description": "Contract approved by legal. Awaiting final procurement sign-off.",
+      "dealValue": "75000",
+      "pipelineStage": "Closed Won",
+      "acquisitionSource": "Cold Outreach",
+      "assignedTo": "David Kim (Regional Sales Manager)",
+      "followUps": [
+        {
+          "title": "Final Procurement & Sign-off Check oo",
+          "type": "Meeting",
+          "status": "Complete",
+          "dueDate": "2026-10-30",
+          "dueTime": "11:30 AM",
+          "notes": "Confirm legal approval and review procurement sign-off milestones.",
+          "leadId": "lead-6",
+          "assignTo": "David Kim (Regional Sales Manager)",
+          "id": "fu-6",
+          "leadName": "David Kim",
+          "assignedTo": "David Kim (Regional Sales Manager)",
+          "followUp": "Final Procurement & Sign-off Check oo"
+        }
+      ]
+    },
+    {
+      "id": "lead-7",
+      "name": "Chloe Dupont",
+      "email": "chloe.dupont@lumieredigital.fr",
+      "phone": "+33 1 42 68 55 00",
+      "dob": "1993-12-05",
+      "gender": "Female",
+      "address": "14 Rue de la Paix",
+      "pincode": "75002",
+      "city": "Paris",
+      "state": "Île-de-France",
+      "country": "France",
+      "description": "Budget deferred to Q4 due to internal restructuring.",
+      "dealValue": "18500",
+      "pipelineStage": "Lost",
+      "acquisitionSource": "Email Campaign",
+      "assignedTo": "Suresh Patel (Production Floor Supervisor)",
+      "followUps": [
+        {
+          "title": "qjgh,FIL",
+          "type": "Message",
+          "status": "Pending",
+          "dueDate": "2026-11-25",
+          "dueTime": "7:00",
+          "notes": ",MSNVHKSGVK",
+          "leadId": "lead-7",
+          "assignTo": "Chloe Dupont (Senior Sales Executive)",
+          "id": "1793616981374",
+          "followUp": "qjgh,FIL",
+          "leadName": "Chloe Dupont",
+          "assignedTo": "Chloe Dupont (Senior Sales Executive)"
+        }
+      ]
+    },
+    {
+      "id": "lead-8",
+      "name": "Carlos Gomez",
+      "email": "carlos.g@solartechenergy.com",
+      "phone": "+1 (555) 902-3341",
+      "dob": "1983-06-14",
+      "gender": "Male",
+      "address": "3400 Ocean Drive, Suite 12",
+      "pincode": "33139",
+      "city": "Miami",
+      "state": "Florida",
+      "country": "United States",
+      "description": "Met at CleanTech Summit 2026. Needs proposal for field agent CRM.",
+      "dealValue": "41000",
+      "pipelineStage": "Qualified",
+      "acquisitionSource": "Event",
+      "assignedTo": "Mahesh Yadav (Packaging & Dispatch Helper)",
+      "followUps": []
+    },
+    {
+      "id": "lead-10",
+      "name": "Aarav Patel",
+      "email": "aarav.patel@zenithlogistics.com",
+      "phone": "+1 (555) 865-1123",
+      "dob": "1989-02-17",
+      "gender": "Male",
+      "address": "500 Peachtree St NE, Suite 800",
+      "pincode": "30308",
+      "city": "Atlanta",
+      "state": "Georgia",
+      "country": "United States",
+      "description": "Negotiating enterprise SLA and onboarding support package.",
+      "dealValue": "62000",
+      "pipelineStage": "Negotiation",
+      "acquisitionSource": "Referral",
+      "assignedTo": "Mahesh Yadav (Packaging & Dispatch Helper)",
+      "followUps": [],
+      "leadStage": "Negotiation",
+      "status": "Lost",
+      "serviceInterestedIn": ""
+    },
+    {
+      "id": "WyK2rlkA3R8",
+      "name": "ishan vaghani",
+      "email": "bhikadiyaisha1410@gmail.com",
+      "phone": "+915686451354",
+      "dob": "",
+      "gender": "Male",
+      "address": "plono 35,behind railway hospital, laltanki, bhavnagar:364003",
+      "pincode": "99887",
+      "city": "Bhavnagar",
+      "state": "Gujarat",
+      "country": "India",
+      "description": "want to buy silk fabric",
+      "dealValue": "9000",
+      "pipelineStage": "New Lead",
+      "leadStage": "New Lead",
+      "status": "Pending",
+      "assignedTo": "Unassigned",
+      "serviceInterestedIn": "Cotton Cambric, Poplin & Voile",
+      "acquisitionSource": "Event"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Essence Mascara Lash Princess",
+      "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+      "category": "beauty",
+      "price": 9.99,
+      "discountPercentage": 10.48,
+      "rating": 2.56,
+      "stock": 99,
+      "tags": [
+        "beauty",
+        "mascara"
+      ],
+      "brand": "Essence",
+      "sku": "BEA-ESS-ESS-001",
+      "weight": 4,
+      "dimensions": {
+        "width": 15.14,
+        "height": 13.08,
+        "depth": 22.99
+      },
+      "warrantyInformation": "1 week warranty",
+      "shippingInformation": "Ships in 3-5 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 3,
+          "comment": "Would not recommend!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Collins",
+          "reviewerEmail": "eleanor.collins@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Very satisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Lucas Gordon",
+          "reviewerEmail": "lucas.gordon@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Eleanor Collins",
+          "reviewerEmail": "eleanor.collins@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 48,
+      "meta": {
+        "createdAt": "2025-10-09T14:47:01.588Z",
+        "updatedAt": "2026-05-23T11:27:41.868Z",
+        "barcode": "5784719087687",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+    },
+    {
+      "id": "2",
+      "title": "Eyeshadow Palette with Mirror",
+      "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+      "category": "beauty",
+      "price": 19.99,
+      "discountPercentage": 18.19,
+      "rating": 2.86,
+      "stock": 34,
+      "tags": [
+        "beauty",
+        "eyeshadow"
+      ],
+      "brand": "Glamour Beauty",
+      "sku": "BEA-GLA-EYE-002",
+      "weight": 9,
+      "dimensions": {
+        "width": 9.26,
+        "height": 22.47,
+        "depth": 27.67
+      },
+      "warrantyInformation": "1 year warranty",
+      "shippingInformation": "Ships in 2 weeks",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 5,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Savannah Gomez",
+          "reviewerEmail": "savannah.gomez@x.dummyjson.com"
+        },
+        {
+          "rating": 4,
+          "comment": "Awesome product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Christian Perez",
+          "reviewerEmail": "christian.perez@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Nicholas Bailey",
+          "reviewerEmail": "nicholas.bailey@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "7 days return policy",
+      "minimumOrderQuantity": 20,
+      "meta": {
+        "createdAt": "2024-12-03T11:29:45.706Z",
+        "updatedAt": "2025-08-24T16:52:47.806Z",
+        "barcode": "9170275171413",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+    },
+    {
+      "id": "3",
+      "title": "Powder Canister",
+      "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+      "category": "beauty",
+      "price": 14.99,
+      "discountPercentage": 9.84,
+      "rating": 4.64,
+      "stock": 89,
+      "tags": [
+        "beauty",
+        "face powder"
+      ],
+      "brand": "Velvet Touch",
+      "sku": "BEA-VEL-POW-003",
+      "weight": 8,
+      "dimensions": {
+        "width": 29.27,
+        "height": 27.93,
+        "depth": 20.59
+      },
+      "warrantyInformation": "3 months warranty",
+      "shippingInformation": "Ships in 1-2 business days",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Alexander Jones",
+          "reviewerEmail": "alexander.jones@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Highly impressed!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Elijah Cruz",
+          "reviewerEmail": "elijah.cruz@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Very dissatisfied!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Avery Perez",
+          "reviewerEmail": "avery.perez@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 22,
+      "meta": {
+        "createdAt": "2025-01-08T18:30:12.844Z",
+        "updatedAt": "2025-11-26T14:49:26.980Z",
+        "barcode": "8418883906837",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+    },
+    {
+      "id": "4",
+      "title": "Red Lipstick",
+      "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+      "category": "beauty",
+      "price": 12.99,
+      "discountPercentage": 12.16,
+      "rating": 4.36,
+      "stock": 91,
+      "tags": [
+        "beauty",
+        "lipstick"
+      ],
+      "brand": "Chic Cosmetics",
+      "sku": "BEA-CHI-LIP-004",
+      "weight": 1,
+      "dimensions": {
+        "width": 18.11,
+        "height": 28.38,
+        "depth": 22.17
+      },
+      "warrantyInformation": "3 year warranty",
+      "shippingInformation": "Ships in 1 week",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 4,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Liam Garcia",
+          "reviewerEmail": "liam.garcia@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Ruby Andrews",
+          "reviewerEmail": "ruby.andrews@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Would buy again!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Clara Berry",
+          "reviewerEmail": "clara.berry@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "7 days return policy",
+      "minimumOrderQuantity": 40,
+      "meta": {
+        "createdAt": "2025-11-22T23:28:00.911Z",
+        "updatedAt": "2026-01-26T01:31:40.721Z",
+        "barcode": "9467746727219",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp"
+    },
+    {
+      "id": "5",
+      "title": "Red Nail Polish",
+      "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+      "category": "beauty",
+      "price": 8.99,
+      "discountPercentage": 11.44,
+      "rating": 4.32,
+      "stock": 79,
+      "tags": [
+        "beauty",
+        "nail polish"
+      ],
+      "brand": "Nail Couture",
+      "sku": "BEA-NAI-NAI-005",
+      "weight": 8,
+      "dimensions": {
+        "width": 21.63,
+        "height": 16.48,
+        "depth": 29.84
+      },
+      "warrantyInformation": "1 month warranty",
+      "shippingInformation": "Ships overnight",
+      "availabilityStatus": "In Stock",
+      "reviews": [
+        {
+          "rating": 2,
+          "comment": "Poor quality!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Benjamin Wilson",
+          "reviewerEmail": "benjamin.wilson@x.dummyjson.com"
+        },
+        {
+          "rating": 5,
+          "comment": "Great product!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Liam Smith",
+          "reviewerEmail": "liam.smith@x.dummyjson.com"
+        },
+        {
+          "rating": 1,
+          "comment": "Very unhappy with my purchase!",
+          "date": "2025-04-30T09:41:02.053Z",
+          "reviewerName": "Clara Berry",
+          "reviewerEmail": "clara.berry@x.dummyjson.com"
+        }
+      ],
+      "returnPolicy": "No return policy",
+      "minimumOrderQuantity": 22,
+      "meta": {
+        "createdAt": "2025-10-03T07:39:53.470Z",
+        "updatedAt": "2026-04-24T00:21:44.635Z",
+        "barcode": "4063010628104",
+        "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+      },
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp"
+      ],
+      "thumbnail": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "D9WfR0E3FQM",
+      "leadId": "lead-1",
+      "leadName": "isha Bhikadiya",
+      "status": "Scheduled",
+      "meetingHost": "",
+      "subject": "njkwgk",
+      "scheduleAt": "2026-11-26T18:35",
+      "description": "mqjfkj,"
+    },
+    {
+      "id": "6JCpIIDTU7o",
+      "leadId": "lead-1",
+      "leadName": "isha Bhikadiya",
+      "status": "Scheduled",
+      "meetingHost": "",
+      "subject": "jkwehgjkwg",
+      "scheduleAt": "2026-11-19T06:41",
+      "description": "qkjefgk"
+    },
+    {
+      "id": "0iaoKVOHT94",
+      "leadId": "lead-5",
+      "leadName": "Priya Sharma",
+      "status": "Scheduled",
+      "meetingHost": "",
+      "subject": "kj3fk3jr3",
+      "scheduleAt": "2026-12-04T11:43",
+      "description": "hj2"
+    },
+    {
+      "id": "nciugfPJ3TA",
+      "leadId": "lead-4",
+      "leadName": "Marcus Vance",
+      "status": "Scheduled",
+      "meetingHost": "",
+      "subject": "jwhgrfwjq",
+      "scheduleAt": "2026-11-19T18:51",
+      "description": "ekjbhilweh"
+    },
+    {
+      "id": "JMi8_HkjOPY",
+      "leadId": "lead-1",
+      "leadName": "isha Bhikadiya",
+      "status": "Scheduled",
+      "meetingHost": "Devendra Mehta (Operations Admin)",
+      "subject": "nrckj",
+      "scheduleAt": "2026-11-11T06:55",
+      "description": "ef"
+    },
+    {
+      "id": "CfKyrcGER54",
+      "leadId": "lead-6",
+      "leadName": "David Kim",
+      "status": "Scheduled",
+      "meetingHost": "David Kim (Regional Sales Manager)",
+      "subject": "em,n,wm",
+      "scheduleAt": "2026-11-27T10:58",
+      "description": "mcxkl/"
+    }
+  ],
+  "staff": [
+    {
+      "id": "staff-1",
+      "staffId": "STF-001",
+      "staffName": "Ramesh Kumar",
+      "mobileNumber": "+91 98765 43210",
+      "staffCategory": "Workers",
+      "designation": "Machine Operator",
+      "joiningDate": "2026-01-15",
+      "salaryType": "Monthly",
+      "salaryAmount": 29000,
+      "address": "14 Industrial Estate, Phase 2, Surat, Gujarat",
+      "status": "Active"
+    },
+    {
+      "id": "staff-2",
+      "staffId": "STF-002",
+      "staffName": "Suresh Patel",
+      "mobileNumber": "+91 98250 11223",
+      "staffCategory": "Factory Supervisor",
+      "designation": "Production Floor Supervisor",
+      "joiningDate": "2025-08-10",
+      "salaryType": "Monthly",
+      "salaryAmount": 42000,
+      "address": "22 Shivaji Nagar, Ring Road, Surat, Gujarat",
+      "status": "Active"
+    },
+    {
+      "id": "staff-3",
+      "staffId": "STF-003",
+      "staffName": "Priya Verma",
+      "mobileNumber": "+91 97123 44556",
+      "staffCategory": "Sales Executive",
+      "designation": "Regional Sales Executive",
+      "joiningDate": "2025-11-01",
+      "salaryType": "Monthly",
+      "salaryAmount": 38000,
+      "address": "305 Silver Arcade, SG Highway, Ahmedabad, Gujarat",
+      "status": "Active"
+    },
+    {
+      "id": "staff-4",
+      "staffId": "STF-004",
+      "staffName": "Mahesh Yadav",
+      "mobileNumber": "+91 99098 77665",
+      "staffCategory": "Workers",
+      "designation": "Packaging & Dispatch Helper",
+      "joiningDate": "2026-03-20",
+      "salaryType": "Daily",
+      "salaryAmount": 850,
+      "address": "87 Laxmi Colony, GIDC Sachin, Surat, Gujarat",
+      "status": "On Leave"
+    },
+    {
+      "id": "staff-5",
+      "staffId": "STF-005",
+      "staffName": "Anjali Deshmukh",
+      "mobileNumber": "+91 98980 33445",
+      "staffCategory": "Factory Supervisor",
+      "designation": "Quality Control Supervisor",
+      "joiningDate": "2025-04-12",
+      "salaryType": "Monthly",
+      "salaryAmount": 45000,
+      "address": "19 Green Park Society, Vesu, Surat, Gujarat",
+      "status": "Active"
+    },
+    {
+      "id": "staff-6",
+      "staffId": "STF-006",
+      "staffName": "Vikram Chauhan",
+      "mobileNumber": "+91 97270 66778",
+      "staffCategory": "Sales Management",
+      "designation": "Wholesale Account Coordinator",
+      "joiningDate": "2025-06-18",
+      "salaryType": "Monthly",
+      "salaryAmount": 34000,
+      "address": "402 Business Hub, Station Road, Vadodara, Gujarat",
+      "status": "Inactive"
+    },
+    {
+      "id": "WBEgcqwL55A",
+      "staffId": "STF-011",
+      "staffName": "Ishan Vgahani",
+      "mobileNumber": "9428656828",
+      "staffCategory": "Sales Manager",
+      "designation": "Machine Operator",
+      "joiningDate": "2026-12-10",
+      "salaryType": "Daily",
+      "salaryAmount": 30000,
+      "address": "plot no :1102",
+      "status": "Active"
+    },
+    {
+      "id": "d4saoUOk2Zk",
+      "staffId": "STF-012",
+      "staffName": "nevil bhikadiya",
+      "mobileNumber": "9428656828",
+      "staffCategory": "Worker",
+      "designation": "Regional Sales Executive",
+      "joiningDate": "",
+      "salaryType": "Monthly",
+      "salaryAmount": 80000,
+      "address": "plot no :58",
+      "status": "Active"
+    },
+    {
+      "id": "5LiCbQdBQmY",
+      "staffId": "STF-007",
+      "staffName": "isha bhikadiya",
+      "mobileNumber": "+91 97123 44556",
+      "staffCategory": "Sales Manager",
+      "designation": "Machine Operator",
+      "joiningDate": "2026-12-10",
+      "salaryType": "Weekly",
+      "salaryAmount": 30000,
+      "address": "mjhghgk hgh",
+      "status": "Active"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "invoiceNo": "INV-1001",
+      "invoiceDate": "2026-12-01",
+      "customerName": "Sarah Connor",
+      "fabricName": "Cotton Twill 60x60",
+      "qty": 250,
+      "ratePerMeter": 180,
+      "amount": 45000,
+      "discount": 1000,
+      "gst": 5,
+      "subtotal": 44000,
+      "grandTotal": 46200,
+      "status": "Paid"
+    },
+    {
+      "id": "inv-2",
+      "invoiceNo": "INV-1002",
+      "invoiceDate": "2026-12-03",
+      "customerName": "Aarav Textiles Pvt Ltd",
+      "fabricName": "Denim Indigo 12oz",
+      "qty": 400,
+      "ratePerMeter": 200,
+      "amount": 80000,
+      "discount": 1500,
+      "gst": 5,
+      "subtotal": 78500,
+      "grandTotal": 82425,
+      "status": "Pending"
+    },
+    {
+      "id": "inv-3",
+      "invoiceNo": "INV-1003",
+      "invoiceDate": "2026-12-05",
+      "customerName": "Patel Fabrics & Looms",
+      "fabricName": "Polyester Satin",
+      "qty": 300,
+      "ratePerMeter": 175,
+      "amount": 52500,
+      "discount": 500,
+      "gst": 5,
+      "subtotal": 52000,
+      "grandTotal": 54600,
+      "status": "Partial"
+    },
+    {
+      "id": "inv-4",
+      "invoiceNo": "INV-1004",
+      "invoiceDate": "2026-12-06",
+      "customerName": "Meera Garments",
+      "fabricName": "Linen Blend Natural",
+      "qty": 120,
+      "ratePerMeter": 260,
+      "amount": 31200,
+      "discount": 0,
+      "gst": 5,
+      "subtotal": 31200,
+      "grandTotal": 32760,
+      "status": "Paid"
+    },
+    {
+      "id": "inv-5",
+      "invoiceNo": "INV-1005",
+      "invoiceDate": "2026-12-07",
+      "customerName": "Sunrise Apparel Co.",
+      "fabricName": "Rayon Printed Floral",
+      "qty": 400,
+      "ratePerMeter": 160,
+      "amount": 64000,
+      "discount": 2000,
+      "gst": 12,
+      "subtotal": 62000,
+      "grandTotal": 69440,
+      "status": "Overdue"
+    },
+    {
+      "id": "inv-6",
+      "invoiceNo": "INV-1006",
+      "invoiceDate": "2026-12-08",
+      "customerName": "Krishna Spinning Mills",
+      "fabricName": "Combed Cotton Poplin",
+      "qty": 200,
+      "ratePerMeter": 145,
+      "amount": 29000,
+      "discount": 100,
+      "gst": 5,
+      "subtotal": 28900,
+      "grandTotal": 30345,
+      "status": "Partial"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

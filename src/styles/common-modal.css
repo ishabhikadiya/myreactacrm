@@ -1,0 +1,246 @@
+/* ==========================================================
+   COMMON MODAL STYLES (Shared across CRM Modals)
+   ========================================================== */
+
+@keyframes crmModalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes crmModalScaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Backdrop Overlay */
+.modal-backdrop,
+.followup-modal,
+.meeting-modal-backdrop,
+.staff-modal-backdrop,
+.staff-view-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10001;
+  padding: 16px;
+  animation: crmModalFadeIn 0.2s ease-out;
+}
+
+/* Dialog Card */
+.modal-card,
+.followup-modal-content,
+.meeting-modal-card,
+.staff-modal-card,
+.staff-view-modal {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22), 0 4px 12px rgba(15, 23, 42, 0.08);
+  animation: crmModalScaleUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+/* Header */
+.followup-modal-header,
+.meeting-modal-header,
+.staff-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  border-bottom: 1px solid #f1f5f9;
+  flex-shrink: 0;
+}
+
+.followup-modal-title,
+.meeting-modal-title,
+.staff-modal-title {
+  margin: 0;
+  font-size: 18.5px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.followup-modal-subtitle,
+.meeting-modal-subtitle,
+.staff-modal-subtitle {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  color: #64748b;
+  font-weight: 400;
+}
+
+.followup-modal-subtitle strong,
+.meeting-modal-subtitle strong,
+.staff-modal-subtitle strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.followup-modal-close,
+.meeting-modal-close,
+.staff-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  line-height: 1;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: all 0.15s ease;
+}
+
+.followup-modal-close:hover,
+.meeting-modal-close:hover,
+.staff-modal-close:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Form & Scrollable Body */
+.lead-modal-form,
+.followup-modal-form,
+.followup-modal-content > form,
+.meeting-modal-form,
+.staff-modal-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.followup-modal-body,
+.meeting-modal-body,
+.staff-modal-body {
+  padding: 20px 24px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+/* Form Labels & Inputs */
+.followup-modal-form-label,
+.meeting-modal-label,
+.staff-modal-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.followup-modal-form-input,
+.meeting-modal-input,
+.meeting-modal-textarea,
+.staff-modal-input,
+.staff-modal-textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 13.5px;
+  color: #1e293b;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.followup-modal-form-input:focus,
+.staff-modal-input:focus,
+.staff-modal-textarea:focus {
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
+}
+
+.meeting-modal-input::placeholder,
+.meeting-modal-textarea::placeholder,
+.staff-modal-input::placeholder,
+.staff-modal-textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* Footer & Action Buttons */
+.followup-modal-footer,
+.meeting-modal-footer,
+.staff-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-top: 1px solid #f1f5f9;
+  background-color: #f8fafc;
+  flex-shrink: 0;
+}
+
+.followup-modal-btn,
+.meeting-modal-btn,
+.staff-modal-btn {
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.followup-modal-btn-cancel,
+.followup-modal-cancel-btn,
+.meeting-modal-btn-cancel,
+.staff-modal-btn-cancel {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #475569;
+}
+
+.followup-modal-btn-cancel:hover,
+.followup-modal-cancel-btn:hover,
+.meeting-modal-btn-cancel:hover,
+.staff-modal-btn-cancel:hover {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  border-color: #94a3b8;
+}
+
+.followup-modal-btn-submit,
+.followup-modal-submit-btn,
+.staff-modal-btn-submit {
+  background: linear-gradient(135deg, #0d9488, #0f766e);
+  border: none;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(13, 148, 136, 0.25);
+}
+
+.followup-modal-btn-submit:hover,
+.followup-modal-submit-btn:hover,
+.staff-modal-btn-submit:hover {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.35);
+  transform: translateY(-1px);
+}

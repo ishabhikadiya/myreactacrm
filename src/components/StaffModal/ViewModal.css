@@ -1,0 +1,187 @@
+/* ==========================================================
+   Staff View Modal Specific Styles
+   (Base modal backdrop & card shell live in src/styles/common-modal.css)
+   ========================================================== */
+
+.staff-view-modal {
+  max-width: 660px;
+}
+
+/* Modal Hero Header */
+.staff-view-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f0fdfa 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.staff-view-profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.staff-view-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+}
+
+.staff-view-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.staff-view-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+
+.staff-view-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.staff-view-close {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  font-size: 20px;
+  line-height: 1;
+  color: #64748b;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.staff-view-close:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+/* Modal Body & Detail Cards */
+.staff-view-body {
+  padding: 20px 24px;
+  overflow-y: auto;
+}
+
+.staff-view-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.staff-view-field {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 11px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.staff-view-field:hover {
+  border-color: #cbd5e1;
+  background-color: #ffffff;
+}
+
+.staff-view-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.staff-view-field.salary-highlight {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+  border-color: #bbf7d0;
+}
+
+.staff-view-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+}
+
+.staff-view-label svg {
+  color: #0d9488;
+  flex-shrink: 0;
+}
+
+.staff-view-field.salary-highlight .staff-view-label svg {
+  color: #059669;
+}
+
+.staff-view-value {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.staff-view-field.salary-highlight .staff-view-value {
+  color: #047857;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* Footer */
+.staff-view-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 14px 24px;
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.staff-view-dismiss-btn {
+  padding: 8px 20px;
+  background-color: #0f172a;
+  border: 1px solid #0f172a;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.staff-view-dismiss-btn:hover {
+  background-color: #1e293b;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 560px) {
+  .staff-view-grid {
+    grid-template-columns: 1fr;
+  }
+}

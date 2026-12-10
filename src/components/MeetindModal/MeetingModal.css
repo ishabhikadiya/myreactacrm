@@ -1,0 +1,44 @@
+/* ==========================================================
+   Meeting Modal Specific Styles
+   (Base modal shell lives in src/styles/common-modal.css)
+   ========================================================== */
+
+.meeting-modal-card {
+  max-width: 620px;
+}
+
+.meeting-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.meeting-modal-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.meeting-modal-input:focus,
+.meeting-modal-textarea:focus {
+  border-color: #7e22ce;
+  box-shadow: 0 0 0 3px rgba(126, 34, 206, 0.12);
+}
+
+.meeting-modal-textarea {
+  resize: vertical;
+  min-height: 85px;
+}
+
+.meeting-modal-btn-primary {
+  background: linear-gradient(135deg, #7e22ce, #6b21a8);
+  border: none;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(126, 34, 206, 0.25);
+}
+
+.meeting-modal-btn-primary:hover {
+  background: linear-gradient(135deg, #6b21a8, #581c87);
+  box-shadow: 0 4px 12px rgba(126, 34, 206, 0.35);
+  transform: translateY(-1px);
+}

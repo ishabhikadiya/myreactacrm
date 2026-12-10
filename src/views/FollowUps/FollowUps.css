@@ -1,0 +1,628 @@
+/* ==========================================================
+   FOLLOW UPS TABLE & PAGE STYLES
+   Executive CRM Dashboard Design System
+   ========================================================== */
+
+/* Main Page Container */
+.followups-page-wrapper {
+  min-height: calc(100vh - 70px);
+  padding: 16px 24px 28px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+.followups-container {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-sizing: border-box;
+}
+
+/* ==========================================================
+   HEADER & ACTIONS TOOLBAR
+   ========================================================== */
+.followups-header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background-color: #ffffff;
+  padding: 16px 22px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+/* ==========================================================
+   FOLLOW UPS KPI SUMMARY STATS
+   ========================================================== */
+.followups-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  width: 100%;
+}
+
+.followups-stat-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px 18px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.followups-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  border-color: #cbd5e1;
+}
+
+.followups-stat-card .stat-icon-wrapper {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+}
+
+.followups-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+}
+
+.followups-header-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.followups-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.followups-heading {
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(18px, 2.5vw, 21px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.followups-count-badge {
+  background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+  color: #0f766e;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 9999px;
+  border: 1px solid #99f6e4;
+  letter-spacing: 0.02em;
+}
+
+.followups-subheading {
+  margin: 0;
+  color: #64748b;
+  font-size: 13.5px;
+}
+
+/* ==========================================================
+   TOOLBAR: SEARCH ON LEFT, ACTION ON RIGHT
+   ========================================================== */
+.followups-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  width: 100%;
+}
+
+/* Left side of the screen: Search Box */
+.followups-toolbar-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 260px;
+  max-width: 380px;
+}
+
+.followups-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.followups-search-box .search-icon {
+  position: absolute;
+  left: 12px;
+  color: #94a3b8;
+  pointer-events: none;
+}
+
+.followups-search-input {
+  width: 100%;
+  padding: 9.5px 34px 9.5px 34px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 13.5px;
+  color: #0f172a;
+  background-color: #f8fafc;
+  outline: none;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.followups-search-input:hover {
+  border-color: #cbd5e1;
+  background-color: #ffffff;
+}
+
+.followups-search-input:focus {
+  background-color: #ffffff;
+  border-color: #0d9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
+}
+
+.followups-search-input::placeholder {
+  color: #94a3b8;
+  font-size: 13.5px;
+}
+
+.clear-search-btn {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: color 0.15s;
+}
+
+.clear-search-btn:hover {
+  color: #1e293b;
+}
+
+/* Right side of the screen: Actions */
+.followups-toolbar-right {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+/* Primary Action Button */
+.add-followup-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #0d9488, #0f766e);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 9.5px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(13, 148, 136, 0.28);
+  white-space: nowrap;
+}
+
+.add-followup-btn:hover {
+  background: linear-gradient(135deg, #0f766e, #115e59);
+  box-shadow: 0 4px 14px rgba(13, 148, 136, 0.38);
+  transform: translateY(-1px);
+}
+
+.add-followup-btn:active {
+  transform: translateY(0);
+}
+
+/* ==========================================================
+   TABLE CARD & SCROLL CONTAINER
+   ========================================================== */
+.followups-table-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+  overflow: hidden;
+}
+
+.followups-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Scrollbar Styling */
+.followups-table-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.followups-table-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.followups-table-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.followups-table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* ==========================================================
+   THE FOLLOW UPS TABLE
+   ========================================================== */
+.followups-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  min-width: 860px;
+}
+
+/* Table Header */
+.followups-table thead th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 10px 14px;
+  border-bottom: 1.5px solid #e2e8f0;
+  white-space: nowrap;
+  user-select: none;
+}
+
+/* Specific Column Widths & Alignments */
+.followups-table .th-sr {
+  width: 80px;
+  text-align: center;
+}
+
+.followups-table .th-followup {
+  width: 25%;
+}
+
+.followups-table .th-lead {
+  width: 20%;
+}
+
+.followups-table .th-due {
+  width: 23%;
+}
+
+.followups-table .th-assigned {
+  width: 18%;
+}
+
+.followups-table .th-actions {
+  width: 120px;
+  text-align: right;
+  padding-right: 16px;
+}
+
+/* Table Body Rows */
+.followups-table tbody td {
+  padding: 8px 14px;
+  font-size: 13.5px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.followups-table-row {
+  transition: background-color 0.15s ease;
+}
+
+.followups-table-row:hover {
+  background-color: #f8fafc;
+}
+
+.followups-table .td-sr {
+  text-align: center;
+}
+
+.followup-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.followup-title {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.followup-title.clickable-title {
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.followup-title.clickable-title:hover {
+  color: #0d9488;
+  text-decoration: underline;
+}
+
+.followup-type-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+
+.lead-name-text {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.due-datetime-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+}
+
+.due-datetime-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+.due-date-text {
+  color: #0f172a;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.due-time-separator {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.due-time-text {
+  color: #475569;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+/* Follow-Up Status Tags under Due Date & Time */
+.due-status-tags {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.followup-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7.5px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  line-height: 1.25;
+}
+
+.followup-status-badge.status-pending {
+  background-color: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fde68a;
+}
+
+.followup-status-badge.status-not-started {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #e2e8f0;
+}
+
+.followup-status-badge.status-complete,
+.followup-status-badge.status-completed {
+  background-color: #dcfce7;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+/* Overdue Badge */
+.overdue-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4.5px;
+  padding: 2px 7.5px;
+  border-radius: 9999px;
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  line-height: 1.25;
+}
+
+.overdue-badge .overdue-icon {
+  flex-shrink: 0;
+  color: #ef4444;
+}
+
+/* Subtle Row cue for overdue followups */
+.followups-table-row.is-overdue {
+  background-color: #fffdfd;
+}
+
+.followups-table-row.is-overdue:hover {
+  background-color: #fef2f2;
+}
+
+.followups-table-row.is-overdue .due-date-text {
+  color: #b91c1c;
+}
+
+.assignee-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.assignee-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.assignee-name {
+  color: #334155;
+  font-weight: 500;
+}
+
+.followups-table .td-actions {
+  text-align: right;
+  padding-right: 16px;
+}
+
+.actions-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ==========================================================
+   EMPTY TABLE STATE (Clean & Beautiful)
+   ========================================================== */
+.empty-table-row {
+  background-color: #ffffff;
+}
+
+.empty-table-cell {
+  padding: 60px 24px !important;
+  text-align: center;
+  border-bottom: none !important;
+}
+
+.empty-table-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.empty-icon-wrapper {
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #f0fdfa, #ccfbf1);
+  border: 1.5px solid #99f6e4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0d9488;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.08);
+}
+
+.empty-title {
+  margin: 0 0 8px 0;
+  color: #0f172a;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.empty-description {
+  margin: 0;
+  color: #64748b;
+  font-size: 13.5px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ==========================================================
+   RESPONSIVE ADJUSTMENTS
+   ========================================================== */
+@media (max-width: 900px) {
+  .followups-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .followups-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .followups-toolbar-left {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .followups-toolbar-right {
+    width: 100%;
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .followups-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .followups-page-wrapper {
+    padding: 16px 12px 36px;
+  }
+
+  .followups-header {
+    padding: 16px 18px;
+    gap: 14px;
+  }
+
+  .followups-toolbar-right,
+  .followups-toolbar-right .add-followup-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
