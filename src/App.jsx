@@ -409,7 +409,21 @@ function App() {
   //handle staff
 
   async function handleStaffSave(newStaff) {
-    const updatedStaff = [...staff, newStaff];
+    const activeUser = getActiveUser(currentUser);
+    const matchedStaff = staff.find(
+      (s) => `${s.staffId}-${s.staffName}`.toLowerCase() === (activeUser?.userid || '').toLowerCase()
+    );
+    const createdBy =
+      matchedStaff?.staffName ||
+      activeUser?.userid ||
+      activeUser?.email ||
+      'Owner';
+    const staffWithCreator = {
+      ...newStaff,
+      createdBy: newStaff.createdBy || createdBy,
+    };
+
+    const updatedStaff = [...staff, staffWithCreator];
     setStaff(updatedStaff);
     localStorage.setItem('staffs', JSON.stringify(updatedStaff));
 
@@ -419,13 +433,13 @@ function App() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(newStaff),
+        body: JSON.stringify(staffWithCreator),
       });
 
       if (res.ok) {
         const savedStaff = await res.json();
         setStaff((prev) => {
-          const synced = prev.map((s) => (s.id === newStaff.id ? savedStaff : s));
+          const synced = prev.map((s) => (s.id === staffWithCreator.id ? savedStaff : s));
           localStorage.setItem('staffs', JSON.stringify(synced));
           return synced;
         });
@@ -489,6 +503,38 @@ function App() {
       }
     } catch (error) {
       console.warn('Backend server not reachable, saved in localStorage only:', error);
+    }
+  }
+
+  async function handleUpdateInvoice(updatedInvoice) {
+    const updatedInvoices = invoices.map((inv) =>
+      inv.id === updatedInvoice.id ? updatedInvoice : inv
+    );
+    setInvoices(updatedInvoices);
+    localStorage.setItem('invoices', JSON.stringify(updatedInvoices));
+
+    try {
+      await fetch(`${API_URL}/invoices/${updatedInvoice.id}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(updatedInvoice),
+      });
+    } catch (error) {
+      console.warn('Backend server not reachable, updated in localStorage only:', error);
+    }
+  }
+
+  async function handleDeleteInvoice(id) {
+    const updatedInvoices = invoices.filter((inv) => inv.id !== id);
+    setInvoices(updatedInvoices);
+    localStorage.setItem('invoices', JSON.stringify(updatedInvoices));
+
+    try {
+      await fetch(`${API_URL}/invoices/${id}`, {
+        method: 'DELETE',
+      });
+    } catch (error) {
+      console.warn('Backend server not reachable, deleted from localStorage only:', error);
     }
   }
 
@@ -631,6 +677,8 @@ function App() {
               invoices={invoices}
               leads={leads}
               handleAddInvoice={handleAddInvoice}
+              handleUpdateInvoice={handleUpdateInvoice}
+              handleDeleteInvoice={handleDeleteInvoice}
             />
           )}
         />

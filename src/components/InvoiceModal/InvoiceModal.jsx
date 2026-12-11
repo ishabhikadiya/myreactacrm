@@ -8,18 +8,33 @@ function InvoiceModal({
   onSave,
   leads = [],
   nextInvoiceNo = 'INV-1001',
+  selectedInvoice = null,
 }) {
-  const initialData = {
-    invoiceNo: nextInvoiceNo,
-    invoiceDate: new Date().toISOString().split('T')[0],
-    customerName: '',
-    status: 'Pending',
-    fabricName: '',
-    qty: '',
-    ratePerMeter: '',
-    discount: '0',
-    gst: '5',
-  };
+  const isEdit = Boolean(selectedInvoice);
+
+  const initialData = selectedInvoice
+    ? {
+        invoiceNo: selectedInvoice.invoiceNo || nextInvoiceNo,
+        invoiceDate: selectedInvoice.invoiceDate || new Date().toISOString().split('T')[0],
+        customerName: selectedInvoice.customerName || '',
+        status: selectedInvoice.status || 'Pending',
+        fabricName: selectedInvoice.fabricName || '',
+        qty: selectedInvoice.qty ?? '',
+        ratePerMeter: selectedInvoice.ratePerMeter ?? '',
+        discount: selectedInvoice.discount ?? '0',
+        gst: selectedInvoice.gst ?? '5',
+      }
+    : {
+        invoiceNo: nextInvoiceNo,
+        invoiceDate: new Date().toISOString().split('T')[0],
+        customerName: '',
+        status: 'Pending',
+        fabricName: '',
+        qty: '',
+        ratePerMeter: '',
+        discount: '0',
+        gst: '5',
+      };
 
   const [formData, setFormData] = useState(initialData);
 
@@ -52,7 +67,7 @@ function InvoiceModal({
     e.preventDefault();
 
     const newInvoice = {
-      id: `inv-${Date.now()}`,
+      id: selectedInvoice ? selectedInvoice.id : `inv-${Date.now()}`,
       invoiceNo: formData.invoiceNo.trim(),
       invoiceDate: formData.invoiceDate,
       customerName: formData.customerName.trim(),
@@ -85,7 +100,7 @@ function InvoiceModal({
         {/* Modal Header */}
         <div className="staff-modal-header">
           <div>
-            <h2 className="staff-modal-title">Create Invoice</h2>
+            <h2 className="staff-modal-title">{isEdit ? 'Edit Invoice' : 'Create Invoice'}</h2>
             <p className="staff-modal-subtitle">Enter customer, fabric, and billing details</p>
           </div>
           <button
@@ -282,7 +297,7 @@ function InvoiceModal({
               type="submit"
               className="staff-modal-btn staff-modal-btn-submit"
             >
-              Create Invoice
+              {isEdit ? 'Update Invoice' : 'Create Invoice'}
             </button>
           </div>
         </form>

@@ -65,13 +65,14 @@ function FactorySupervisor({ staff = [], handleStaffSave, handleUpdateStaff, han
                   <th>Mobile Number</th>
                   <th>Designation</th>
                   <th>Status</th>
+                  <th>Created By</th>
                   <th className="th-actions">Actions</th>
                 </tr>
               </thead>
               <tbody>
                 {allSupervisors.length === 0 ? (
                   <tr>
-                    <td colSpan="7" style={{ textAlign: 'center', padding: '36px', color: '#64748b' }}>
+                    <td colSpan="8" style={{ textAlign: 'center', padding: '36px', color: '#64748b' }}>
                       No factory supervisor records found.
                     </td>
                   </tr>
@@ -116,6 +117,7 @@ function FactorySupervisor({ staff = [], handleStaffSave, handleUpdateStaff, han
                             <span>{item.status || 'Active'}</span>
                           </span>
                         </td>
+                        <td>{item.createdBy || '—'}</td>
                         <td className="td-actions">
                           <div className="action-buttons-group actions-group">
                             <button

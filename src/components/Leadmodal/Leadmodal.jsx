@@ -549,12 +549,12 @@ function Leadmodal({
           <div className="button-group">
             <button
               type="button"
-              className="btn cancel-btn"
+              className="staff-modal-btn staff-modal-btn-cancel"
               onClick={handleCancel}
             >
               Cancel
             </button>
-            <button type="submit" className="btn submit-btn">
+            <button type="submit" className="staff-modal-btn staff-modal-btn-submit">
               {isAddOpen ? "Add Lead" : "Update Lead"}
             </button>
           </div>

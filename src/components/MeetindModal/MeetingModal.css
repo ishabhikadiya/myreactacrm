@@ -3,10 +3,6 @@
    (Base modal shell lives in src/styles/common-modal.css)
    ========================================================== */
 
-.meeting-modal-card {
-  max-width: 620px;
-}
-
 .meeting-modal-body {
   display: flex;
   flex-direction: column;

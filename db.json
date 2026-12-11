@@ -1,10 +1,17 @@
 {
   "users": [
     {
-      "id": "ngbr8QiZNoI",
+      "id": "dhDWSQYnUJY",
       "userid": "isha-101",
       "password": "isha",
       "role": "owner"
+    },
+    {
+      "id": "vOJsYHCP_Ss",
+      "userid": "ncmnmcm-rv",
+      "email": "bhikadiyaisha1410@gmail.com",
+      "password": "12345678",
+      "role": "Sales Executive"
     }
   ],
   "leads": [
@@ -690,19 +697,6 @@
       "status": "Active"
     },
     {
-      "id": "staff-6",
-      "staffId": "STF-006",
-      "staffName": "Vikram Chauhan",
-      "mobileNumber": "+91 97270 66778",
-      "staffCategory": "Sales Management",
-      "designation": "Wholesale Account Coordinator",
-      "joiningDate": "2025-06-18",
-      "salaryType": "Monthly",
-      "salaryAmount": 34000,
-      "address": "402 Business Hub, Station Road, Vadodara, Gujarat",
-      "status": "Inactive"
-    },
-    {
       "id": "WBEgcqwL55A",
       "staffId": "STF-011",
       "staffName": "Ishan Vgahani",
@@ -740,24 +734,37 @@
       "salaryAmount": 30000,
       "address": "mjhghgk hgh",
       "status": "Active"
+    },
+    {
+      "id": "joyxc_bFiiw",
+      "staffId": "STF-012",
+      "staffName": "Priya Verma",
+      "mobileNumber": "9428656828",
+      "staffCategory": "Sales Manager",
+      "designation": "Regional Sales Executive",
+      "joiningDate": "2026-12-15",
+      "salaryType": "Weekly",
+      "salaryAmount": 44,
+      "address": ",mn,n",
+      "status": "Active"
+    },
+    {
+      "id": "Y6j-H0P6JOA",
+      "staffId": "ncmnmcm",
+      "staffName": "rv",
+      "mobileNumber": "+915686451354",
+      "email": "bhikadiyaisha1410@gmail.com",
+      "staffCategory": "Sales Executive",
+      "designation": "Regional Sales Executive",
+      "joiningDate": "2026-12-24",
+      "salaryType": "Monthly",
+      "salaryAmount": 9,
+      "address": "plono 35,behind railway hospital, laltanki, bhavnagar:364003",
+      "status": "Active",
+      "createdBy": "isha-101"
     }
   ],
   "invoices": [
-    {
-      "id": "inv-1",
-      "invoiceNo": "INV-1001",
-      "invoiceDate": "2026-12-01",
-      "customerName": "Sarah Connor",
-      "fabricName": "Cotton Twill 60x60",
-      "qty": 250,
-      "ratePerMeter": 180,
-      "amount": 45000,
-      "discount": 1000,
-      "gst": 5,
-      "subtotal": 44000,
-      "grandTotal": 46200,
-      "status": "Paid"
-    },
     {
       "id": "inv-2",
       "invoiceNo": "INV-1002",
@@ -831,6 +838,21 @@
       "gst": 5,
       "subtotal": 28900,
       "grandTotal": 30345,
+      "status": "Partial"
+    },
+    {
+      "id": "4s-aJJ7yK88",
+      "invoiceNo": "INV-1007",
+      "invoiceDate": "2026-12-10",
+      "customerName": "Alex Johnson",
+      "fabricName": "ccc",
+      "qty": 14,
+      "ratePerMeter": 100,
+      "amount": 1400,
+      "discount": 0,
+      "gst": 2,
+      "subtotal": 1400,
+      "grandTotal": 1428,
       "status": "Partial"
     }
   ],

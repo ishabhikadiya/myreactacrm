@@ -1,9 +1,5 @@
 /* Base modal shell & buttons live in src/styles/common-modal.css */
 
-.invoice-modal-card {
-  max-width: 680px;
-}
-
 .invoice-section {
   margin-bottom: 18px;
 }

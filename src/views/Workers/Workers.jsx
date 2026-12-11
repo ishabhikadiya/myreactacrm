@@ -2,14 +2,11 @@ import { useState } from 'react';
 import StaffModal from '../../components/StaffModal/StaffModal';
 import { getAvatarGradient, getStatusClass } from '../../utils/helpers';
 import '../Lead/Lead.css';
-import ViewModal from '../../components/StaffModal/ViewModal';
 
 function Workers({ staff = [], handleStaffSave, handleUpdateStaff, handleStaffDelete }) {
   const [isAddOpen, setIsAddOpen] = useState(false);
   const [isEditOpen, setIsEditOpen] = useState(false);
   const [editingStaff, setEditingStaff] = useState(null);
-  const [isViewOpen, setIsViewOpen] = useState(false);
-  const [viewingWorker, setViewingWorker] = useState(null);
 
   const allWorkers = staff.filter(
     (item) => item.staffCategory === 'Worker' || item.staffCategory === 'Workers'
@@ -66,13 +63,14 @@ function Workers({ staff = [], handleStaffSave, handleUpdateStaff, handleStaffDe
                   <th>Mobile Number</th>
                   <th>Designation</th>
                   <th>Status</th>
+                  <th>Created By</th>
                   <th className="th-actions">Actions</th>
                 </tr>
               </thead>
               <tbody>
                 {allWorkers.length === 0 ? (
                   <tr>
-                    <td colSpan="7" style={{ textAlign: 'center', padding: '36px', color: '#64748b' }}>
+                    <td colSpan="8" style={{ textAlign: 'center', padding: '36px', color: '#64748b' }}>
                       No workers records found.
                     </td>
                   </tr>
@@ -117,22 +115,9 @@ function Workers({ staff = [], handleStaffSave, handleUpdateStaff, handleStaffDe
                             <span>{item.status || 'Active'}</span>
                           </span>
                         </td>
+                        <td>{item.createdBy || '—'}</td>
                         <td className="td-actions">
                           <div className="action-buttons-group actions-group">
-                            <button
-                              type="button"
-                              className="action-btn view-btn"
-                              title="View worker details"
-                              onClick={() => {
-                                setViewingWorker(item);
-                                setIsViewOpen(true);
-                              }}
-                            >
-                              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                                <circle cx="12" cy="12" r="3" />
-                              </svg>
-                            </button>
                             <button
                               type="button"
                               className="action-btn edit-btn"
@@ -187,15 +172,6 @@ function Workers({ staff = [], handleStaffSave, handleUpdateStaff, handleStaffDe
         onStaffAdd={handleStaffSave}
         onStaffEdit={handleUpdateStaff}
         handleStaffDelete={handleStaffDelete}
-      />
-
-      <ViewModal
-        isOpen={isViewOpen}
-        onClose={() => {
-          setIsViewOpen(false);
-          setViewingWorker(null);
-        }}
-        selectedStaff={viewingWorker}
       />
     </div>
   );

@@ -5,6 +5,7 @@ const INITIAL_FORM = {
   staffId: '',
   staffName: '',
   mobileNumber: '',
+  email: '',
   staffCategory: '',
   designation: '',
   joiningDate: '',
@@ -49,6 +50,7 @@ function StaffModal({
         staffId: selectedStaff.staffId || '',
         staffName: selectedStaff.staffName || '',
         mobileNumber: selectedStaff.mobileNumber || '',
+        email: selectedStaff.email || '',
         staffCategory: normalizeStaffCategory(selectedStaff.staffCategory),
         designation: selectedStaff.designation || '',
         joiningDate: selectedStaff.joiningDate || '',
@@ -91,15 +93,16 @@ function StaffModal({
     const becomeUser = {
       id: Date.now().toString(),
       userid: id,
+      email: formData.email.trim(),
       password: defaultPassword,
       role: formData.staffCategory,
     }
 
-    console.log(becomeUser);
-
     if (onStaffAdd) {
       onStaffAdd(newStaff);
-      postUsers(becomeUser);
+      if (postUsers) {
+        postUsers(becomeUser);
+      }
     }
 
     setFormData({ ...INITIAL_FORM, staffCategory: normalizedDefaultCategory });
@@ -194,6 +197,18 @@ function StaffModal({
               </div>
 
               <div className="staff-modal-group">
+                <label className="staff-modal-label">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  className="staff-modal-input"
+                  placeholder="e.g. ramesh@example.com"
+                  value={formData.email}
+                  onChange={handleChange}
+                />
+              </div>
+
+              <div className="staff-modal-group">
                 <label className="staff-modal-label">Staff Category</label>
                 <select
                   name="staffCategory"
@@ -258,7 +273,7 @@ function StaffModal({
                 />
               </div>
 
-              <div className="staff-modal-group full-width">
+              <div className="staff-modal-group">
                 <label className="staff-modal-label">Status</label>
                 <select
                   name="status"

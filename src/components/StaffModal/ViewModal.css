@@ -3,10 +3,6 @@
    (Base modal backdrop & card shell live in src/styles/common-modal.css)
    ========================================================== */
 
-.staff-view-modal {
-  max-width: 660px;
-}
-
 /* Modal Hero Header */
 .staff-view-header {
   display: flex;
