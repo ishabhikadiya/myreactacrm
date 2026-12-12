@@ -321,7 +321,8 @@
 }
 
 .status-badge.pending,
-.status-badge.not-started {
+.status-badge.not-started,
+.status-badge.scheduled {
   background: #fef3c7;
   color: #92400e;
 }

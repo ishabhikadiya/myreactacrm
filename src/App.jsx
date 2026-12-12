@@ -604,6 +604,7 @@ function App() {
               leads={leads}
               setLeads={setLeads}
               followUps={followUps}
+              meetings={meetings}
               products={products}
               handleAddLead={handleAddLead}
             />

@@ -8,6 +8,7 @@ function Dashboard({
     leads = [],
     setLeads,
     followUps = [],
+    meetings = [],
     products = [],
     handleAddLead,
 
@@ -21,8 +22,44 @@ function Dashboard({
 
     const totalProducts = products.length;
 
-    // Up to 5 recent follow-ups and leads
-    const recentFollowUps = followUps.slice(0, 5);
+    // Today's date (YYYY-MM-DD in local time)
+    const now = new Date();
+    const todayDate = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+
+    function formatMeetingTime(scheduleAt = '') {
+        if (!scheduleAt.includes('T')) return '';
+        const timePart = scheduleAt.split('T')[1] || '';
+        const [hStr, mStr = '00'] = timePart.split(':');
+        const h = parseInt(hStr, 10);
+        if (isNaN(h)) return timePart;
+        const ampm = h >= 12 ? 'PM' : 'AM';
+        const h12 = h % 12 || 12;
+        return `${String(h12).padStart(2, '0')}:${mStr.slice(0, 2)} ${ampm}`;
+    }
+
+    const todayFollowUps = followUps
+        .filter((f) => f.dueDate === todayDate)
+        .map((f) => ({
+            id: `followup-${f.id}`,
+            kind: f.type || 'Follow-Up',
+            title: f.title || f.followUp || 'Follow Up',
+            leadName: f.leadName || '—',
+            time: f.dueTime || 'Today',
+            status: f.status || 'Pending',
+        }));
+
+    const todayMeetings = meetings
+        .filter((m) => (m.scheduleAt || '').startsWith(todayDate) || m.dueDate === todayDate)
+        .map((m) => ({
+            id: `meeting-${m.id}`,
+            kind: 'Meeting',
+            title: m.subject || 'Meeting',
+            leadName: m.leadName || '—',
+            time: formatMeetingTime(m.scheduleAt) || m.dueTime || 'Today',
+            status: m.status || 'Scheduled',
+        }));
+
+    const todaySchedule = [...todayFollowUps, ...todayMeetings];
     const recentLeads = [...leads].reverse().slice(0, 5);
 
     const displayName = currentUser?.name || (currentUser?.email ? currentUser.email.split('@')[0] : 'User');
@@ -46,7 +83,7 @@ function Dashboard({
                         <span>📊</span> Welcome back, {displayName}!
                     </h1>
                     <p className="dashboard-subtitle">
-                        Here is your daily overview of leads, upcoming follow-ups, and sales activity.
+                        Here is your daily overview of leads, today&apos;s schedule, and sales activity.
                     </p>
                 </div>
             </div>
@@ -112,14 +149,14 @@ function Dashboard({
                 </div>
             </div>
 
-            {/* 2-Column Overview: Follow-Ups and Recent Leads */}
+            {/* 2-Column Overview: Today's Schedule and Recent Leads */}
             <div className="dashboard-columns-grid">
-                {/* Column 1: Upcoming Follow-Ups */}
+                {/* Column 1: Today's Schedule */}
                 <div className="dashboard-panel">
                     <div className="dashboard-panel-header">
                         <div className="panel-title-group">
-                            <h3 className="dashboard-panel-title">📅 Upcoming Follow-Ups</h3>
-                            <span className="panel-count-badge">{recentFollowUps.length}</span>
+                            <h3 className="dashboard-panel-title">📅 Today&apos;s Schedule</h3>
+                            <span className="panel-count-badge">{todaySchedule.length}</span>
                         </div>
                         <button
                             type="button"
@@ -131,28 +168,28 @@ function Dashboard({
                     </div>
 
                     <div className="dashboard-panel-body">
-                        {recentFollowUps.length === 0 ? (
+                        {todaySchedule.length === 0 ? (
                             <div className="dashboard-empty-state">
-                                <p>No follow-ups scheduled yet.</p>
+                                <p>No schedule for today.</p>
                             </div>
                         ) : (
                             <div className="dashboard-list">
-                                {recentFollowUps.map((item) => (
+                                {todaySchedule.map((item) => (
                                     <div key={item.id} className="dashboard-list-item">
                                         <div className="item-main-info">
                                             <span className="item-primary-title">
-                                                {item.title || item.followUp || 'Follow Up'}
+                                                {item.title}
                                             </span>
                                             <span className="item-sub-title">
-                                                Lead: <strong>{item.leadName || '—'}</strong>
+                                                {item.kind} • Lead: <strong>{item.leadName}</strong>
                                             </span>
                                         </div>
                                         <div className="item-side-info">
                                             <span className="item-date-text">
-                                                {item.dueDate || 'No Date'} {item.dueTime ? `• ${item.dueTime}` : ''}
+                                                {item.time}
                                             </span>
                                             <span className={`status-badge ${(item.status || 'Pending').toLowerCase().replace(/\s+/g, '-')}`}>
-                                                {item.status || 'Pending'}
+                                                {item.status}
                                             </span>
                                         </div>
                                     </div>
